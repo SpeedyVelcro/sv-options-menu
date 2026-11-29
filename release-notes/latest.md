@@ -20,6 +20,9 @@
 
 ### Fixes
 - Fixed `UIScaleLimiter` calling `start()` twice.
+- Downgraded options not found message from a warning to a normal
+  console message, since this is not unusual, especially on first
+  launch. This should reduce console spam.
 
 ### Example Game
 #### Features
