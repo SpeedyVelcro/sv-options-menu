@@ -18,6 +18,9 @@
   instead of a `GameOptions`. This should make it easier to edit in
   the inspector.
 
+### Fixes
+- Fixed `UIScaleLimiter` calling `start()` twice.
+
 ### Example Game
 - Added player color setting, which demonstrates the
   `OptionOptionButton` node.
