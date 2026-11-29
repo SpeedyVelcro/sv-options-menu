@@ -8,7 +8,7 @@ extends Control
 
 # Signal connection
 func _on_play_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://example/level/test_level.tscn")
+	get_tree().change_scene_to_file.call_deferred("res://example/level/test_level.tscn")
 
 
 # Signal connection

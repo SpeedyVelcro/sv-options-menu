@@ -22,12 +22,16 @@
 - Fixed `UIScaleLimiter` calling `start()` twice.
 
 ### Example Game
+#### Features
 - Added player color setting, which demonstrates the
   `OptionOptionButton` node.
 - Added player name setting, which demonstrates the `OptionLineEdit`
   node.
 - Added nametag color setting, which demonstrates the
   `OptionColorPickerButton` node.
+
+#### Fixes
+- Defer scene change calls to avoid `is_inside_tree()` errors.
 
 ### Breaking Changes
 - `OptionsConfig.custom_default_options` is now a dictionary with the
