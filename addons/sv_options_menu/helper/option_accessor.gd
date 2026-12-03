@@ -66,6 +66,12 @@ func _exit_tree() -> void:
 	_cloud_options = null
 
 
+## Returns [code]true[/code] if SV Options is started, and [code]false[/code]
+## otherwise.
+func has_started() -> void:
+	return OptionsLifecycle.has_started()
+
+
 ## Sets the linked option to the given value.
 func set_value(value: Variant) -> void:
 	var options = _cloud_options if cloud else _local_options
