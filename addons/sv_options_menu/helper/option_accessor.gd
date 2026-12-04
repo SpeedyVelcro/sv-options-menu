@@ -68,7 +68,7 @@ func _exit_tree() -> void:
 
 ## Returns [code]true[/code] if SV Options is started, and [code]false[/code]
 ## otherwise.
-func has_started() -> void:
+func has_started() -> bool:
 	return OptionsLifecycle.has_started()
 
 
