@@ -6,7 +6,7 @@ it to fit into your project.
 ![Screenshot of some controls from SV Options Menu](./readme-screenshot.png)
 
 ## Installation
-- SV Options Menu requires [Godot 4.7](https://godotengine.org/download/4.x)
+- SV Options Menu requires [Godot 4.8](https://godotengine.org/download/4.x)
 - Download the archive `sv-options-menu-addon-vX.X.X.zip` from the
   [latest release page](https://github.com/SpeedyVelcro/sv-options-menu/releases/latest).
 - Extract the archive into the root directory of your project (i.e. the
